@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0f12">
+<title>عالم مرسيدس</title>
+<link rel="manifest" href="manifest.json">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bar">عالم مرسيدس</div>
+<section id="models"><div class="filters" id="filters"></div><div class="grid" id="modelsGrid"></div></section>
+<section id="faults" hidden><input id="faultSearch" placeholder="ابحث: حرارة، فرامل، بطارية..." style="margin-bottom:16px"><div id="faultList"></div></section>
+<section id="buy" hidden><input id="carSearch" placeholder="ابحث بالموديل أو المدينة" style="margin-bottom:16px"><div class="grid" id="listings"></div></section>
+<section id="sell" hidden>
+<form id="sellForm">
+    <select id="model" required></select>
+    <input id="year" type="number" min="1950" max="2027" placeholder="سنة الصنع" required>
+    <input id="price" type="number" min="1" placeholder="السعر بالجنيه" required>
+    <input id="km" type="number" min="0" placeholder="الكيلومترات" required>
+    <input id="city" placeholder="المدينة" required>
+    <input id="phone" type="tel" pattern="01[0-9]{9}" placeholder="رقم الموبايل (11 رقم)" required>
+    <label class="wide">صورة العربية <input id="photo" type="file" accept="image/*"></label>
+    <textarea id="desc" rows="3" placeholder="وصف حالة العربية"></textarea>
+    <button class="main-btn wide">انشر الإعلان</button>
+  </form>
+</section>
+<section id="detail" hidden></section>
+<nav>
+  <a href="#models">الموديلات</a><a href="#faults">الأعطال</a><a href="#buy">السوق</a><a href="#sell">بيع</a>
+</nav>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
