@@ -48,3 +48,4 @@
   .tap { display:block; color:inherit; text-decoration:none; }
   .back { display:inline-block; color:var(--accent); margin-bottom:12px; text-decoration:none; }
   .call { display:block; text-align:center; margin-top:12px; padding:10px; border-radius:20px; text-decoration:none; }
+nav { background: var(--bg); }
